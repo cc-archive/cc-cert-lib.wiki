@@ -1,1 +1,1 @@
-Docs over yonder https://github.com/creativecommons/cc-cert-core/wiki
+Docs over yonder https://github.com/cc-archive/cc-cert-core/wiki
